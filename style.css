@@ -1,0 +1,18 @@
+body{
+    background-color: rgb(5, 5, 137);
+}
+div{
+    border-top: 5px crimson solid;
+    border-bottom: 5px yellow solid;
+}
+h2{
+    color: wheat;
+    font-weight: bold;
+    font-size: xx-large;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+p{
+    color: aliceblue;
+    font-size: 15px;
+    font-family: monospace;
+}
